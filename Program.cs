@@ -13,8 +13,16 @@ static class HelloWorldProgram {
         int y = 1;
         int z = 2;
 
+        Console.ForegroundColor = ConsoleColor.Green;
+
         Console.WriteLine(x);
         Console.WriteLine($"Hello, {x}");
         Console.WriteLine(y + z);
+
+        Console.ResetColor();
+
+        string? input = Console.ReadLine();
+
+        Console.WriteLine($"You wrote {input}");
     }
 }
