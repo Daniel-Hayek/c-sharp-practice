@@ -8,21 +8,28 @@ static class HelloWorldProgram {
         Console.WriteLine("Your options: ");
         Console.WriteLine("1: View all tasks");
         Console.WriteLine("2: Exit");
+        Console.Write("Your input: ");
 
-        string x = "Test";
-        int y = 1;
-        int z = 2;
+        // string x = "Test";
+        // int y = 1;
+        // int z = 2;
 
-        Console.ForegroundColor = ConsoleColor.Green;
+        // Console.ForegroundColor = ConsoleColor.Green;
 
-        Console.WriteLine(x);
-        Console.WriteLine($"Hello, {x}");
-        Console.WriteLine(y + z);
+        // Console.WriteLine(x);
+        // Console.WriteLine($"Hello, {x}");
+        // Console.WriteLine(y + z);
 
-        Console.ResetColor();
+        // Console.ResetColor();
 
         string? input = Console.ReadLine();
 
-        Console.WriteLine($"You wrote {input}");
+        if (int.Parse(input!) == 1)
+        {
+            Console.WriteLine("Here are your tasks!");
+        } else
+        {
+            Console.WriteLine("Byebye");
+        }
     }
 }
