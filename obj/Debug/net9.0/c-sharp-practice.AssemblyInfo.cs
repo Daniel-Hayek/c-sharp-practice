@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("c-sharp-practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3ef05ab4f39eedf28312b24bf7db29c41c672b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f2910ce6fea0e52553163b552648825527d0c5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("c-sharp-practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("c-sharp-practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
