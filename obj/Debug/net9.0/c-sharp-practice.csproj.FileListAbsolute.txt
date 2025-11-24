@@ -1,0 +1,15 @@
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\bin\Debug\net9.0\c-sharp-practice.exe
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\bin\Debug\net9.0\c-sharp-practice.deps.json
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\bin\Debug\net9.0\c-sharp-practice.runtimeconfig.json
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\bin\Debug\net9.0\c-sharp-practice.dll
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\bin\Debug\net9.0\c-sharp-practice.pdb
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.AssemblyInfoInputs.cache
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.AssemblyInfo.cs
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.csproj.CoreCompileInputs.cache
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.sourcelink.json
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.dll
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\refint\c-sharp-practice.dll
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.pdb
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\c-sharp-practice.genruntimeconfig.cache
+C:\Users\Danny\Desktop\Computer Science\Personal Projects\c-sharp-practice\c-sharp-practice\obj\Debug\net9.0\ref\c-sharp-practice.dll
